@@ -1,12 +1,12 @@
 {
-    "version": "4.17.0",
+    "version": "4.18.0",
     "description": "Workspace multiplexer for AI coding agent",
     "homepage": "https://github.com/openwong2kim/wmux",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openwong2kim/wmux/releases/download/v4.17.0/wmux-4.17.0-full.nupkg#/dl.7z",
-            "hash": "26308c23bb7939b7ee756510258b820f971d996cbb7062fb8ee076081b6e5a71"
+            "url": "https://github.com/openwong2kim/wmux/releases/download/v4.18.0/wmux-4.18.0-full.nupkg#/dl.7z",
+            "hash": "613cfe572aa9b48284f52e49b30d021fe75e3ce27b499fec8dce4e38b9a42478"
         }
     },
     "extract_dir": "lib\\net45",
