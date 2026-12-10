@@ -1,16 +1,16 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "Minimal terminal coding harness running on Bun",
     "homepage": "https://pi.dev",
     "license": "MIT",
     "depends": "bun",
     "url": [
-        "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-coding-agent-install-package.json#/package.json",
-        "https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-coding-agent-install-package-lock.json#/package-lock.json"
+        "https://github.com/earendil-works/pi/releases/download/v1.9.0/pi-coding-agent-install-package.json#/package.json",
+        "https://github.com/earendil-works/pi/releases/download/v1.9.0/pi-coding-agent-install-package-lock.json#/package-lock.json"
     ],
     "hash": [
-        "0414aae22be2b145911b3f8ad3b56f8c5a9ef49d6c5d505a9c4f028dca3a8fd4",
-        "9a24ebfd1cb479c8d3a2fc255e2dfad90f7f892d5e5e928200386818e7059a8f"
+        "5b9d029a1ea233fb23397a04d821a9c23e32a1e3b9419610580faeb63079f9e7",
+        "2cd7bca961459b18742d022769fbe7ecba769d9095e2f534bd5b9a32d05356ce"
     ],
     "installer": {
         "script": [
