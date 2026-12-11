@@ -1,10 +1,10 @@
 {
-    "version": "1.6.1",
+    "version": "1.6.2",
     "description": "Transparent per-process proxy for Windows using user-mode hooks, without TUN or kernel drivers.",
     "homepage": "https://github.com/threatexpert/ProxyLane",
     "license": "MIT",
-    "url": "https://github.com/threatexpert/ProxyLane/releases/download/v1.6.1/ProxyLane-1.6.1-Windows.zip",
-    "hash": "fd4fecc7789c376742032fc336da73d5109bb96bb26ff237538da490b371c449",
+    "url": "https://github.com/threatexpert/ProxyLane/releases/download/v1.6.2/ProxyLane-1.6.2-Windows.zip",
+    "hash": "9139058f2bce390e68ff55499a37c8b99ffad96bb1a99ac5b82c133481a8ac35",
     "architecture": {
         "64bit": {
             "bin": [
