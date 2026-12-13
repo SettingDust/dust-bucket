@@ -1,0 +1,26 @@
+{
+    "version": "1.4.2",
+    "description": "Windows tray utility that syncs system proxy settings with Git, Gradle, and Git in WSL.",
+    "homepage": "https://github.com/linsmod/proxied",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/linsmod/proxied/releases/download/v1.4.2/proxied.exe",
+            "hash": "493081c5281c0c84893b17752537334728913ad86050271e65a465081106a497"
+        }
+    },
+    "shortcuts": [
+        [
+            "proxied.exe",
+            "Proxied"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/linsmod/proxied/releases/download/v$version/proxied.exe"
+            }
+        }
+    }
+}
