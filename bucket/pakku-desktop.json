@@ -1,0 +1,39 @@
+{
+    "version": "1.0.0-alpha.14",
+    "description": "Desktop app for developing Minecraft modpacks",
+    "homepage": "https://github.com/juraj-hrivnak/PakkuDesktop",
+    "license": "Unknown",
+    "##": "Upstream README says the license is not yet decided as of v1.0.0-alpha.12.",
+    "depends": "git",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/juraj-hrivnak/PakkuDesktop/releases/download/v1.0.0-alpha.14/pakku-desktop-1.0.0-win-x64-portable.exe#/pakku-desktop.exe",
+            "hash": "c5bb9c026a1898cd9512af9644eff91408a62f22228b5ad101b60383c152421a"
+        },
+        "arm64": {
+            "url": "https://github.com/juraj-hrivnak/PakkuDesktop/releases/download/v1.0.0-alpha.14/pakku-desktop-1.0.0-win-arm64-portable.exe#/pakku-desktop.exe",
+            "hash": "41fcc2d457d15f206e19f6e5f5be5fcf83630166781bf8952605b0087c664850"
+        }
+    },
+    "bin": "pakku-desktop.exe",
+    "shortcuts": [
+        [
+            "pakku-desktop.exe",
+            "Pakku Desktop"
+        ]
+    ],
+    "checkver": {
+        "url": "https://github.com/juraj-hrivnak/PakkuDesktop/releases",
+        "regex": "releases/tag/v([\\d.]+(?:-[\\w.]+)?)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/juraj-hrivnak/PakkuDesktop/releases/download/v$version/pakku-desktop-$majorVersion.$minorVersion.$patchVersion-win-x64-portable.exe#/pakku-desktop.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/juraj-hrivnak/PakkuDesktop/releases/download/v$version/pakku-desktop-$majorVersion.$minorVersion.$patchVersion-win-arm64-portable.exe#/pakku-desktop.exe"
+            }
+        }
+    }
+}
