@@ -1,0 +1,35 @@
+{
+    "version": "7.13.3",
+    "description": "Self-creating AI agent with persistent memory, a native desktop app, and a headless CLI",
+    "homepage": "https://github.com/razzant/ouroboros",
+    "license": "MIT",
+    "depends": "git",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/razzant/ouroboros/releases/download/v7.13.3/Ouroboros-7.13.3-windows-x64.zip",
+            "hash": "11a793180788f2f2561a76a06ea8f91015a19bb43d12fcc8d47dbd1668eabeee"
+        }
+    },
+    "extract_dir": "Ouroboros",
+    "bin": "bin\\ouroboros.cmd",
+    "shortcuts": [
+        [
+            "Ouroboros.exe",
+            "Ouroboros"
+        ]
+    ],
+    "notes": "Scoop updates the bundled host runtime. Ouroboros manages its source and data separately in ~/Ouroboros; use in-app Update to update that source.",
+    "checkver": {
+        "github": "https://github.com/razzant/ouroboros"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/razzant/ouroboros/releases/download/v$version/Ouroboros-$version-windows-x64.zip",
+                "hash": {
+                    "url": "$baseurl/SHA256SUMS"
+                }
+            }
+        }
+    }
+}
