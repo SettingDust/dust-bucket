@@ -1,0 +1,38 @@
+{
+    "version": "0.3.0-rc.1",
+    "description": "DeepSeek Harness desktop application (development channel).",
+    "homepage": "https://github.com/deepseek-ai/deepseek-harness",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/develop/deepseek-harness-0.3.0-rc.1-win-x64.exe#/dl.7z",
+            "hash": "sha512:2f098a775e87d1480c24ce095e959ace7c6c7fea0824f06d98522d735a841bf780d9a133b7932349f9055cd11e3387309f663c389c7729de4110380039088492"
+        }
+    },
+    "pre_install": [
+        "Expand-7zipArchive \"$dir/`$PLUGINSDIR/app-64.7z\" \"$dir\"",
+        "Remove-Item -LiteralPath \"$dir/`$PLUGINSDIR\" -Recurse -Force"
+    ],
+    "post_install": [
+        "# Let Scoop manage updates; launch from the real version directory instead of the current junction.",
+        "$yaml = \"$dir/resources/app-update.yml\"",
+        "(Get-Content -LiteralPath $yaml) -replace '^url:', '# url:' | Set-Content -LiteralPath $yaml -Encoding ascii",
+        "startmenu_shortcut \"$original_dir/DeepSeek Harness.exe\" 'DeepSeek Harness' $null $null $global"
+    ],
+    "post_uninstall": "Remove-Item -LiteralPath \"$(shortcut_folder $global)\\DeepSeek Harness.lnk\" -Force -ErrorAction SilentlyContinue",
+    "checkver": {
+        "url": "https://download.deepseek.com/dsh-desk/feeds/win-x64/develop.yml",
+        "regex": "(?m)^version:\\s*([^\\s]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/develop/deepseek-harness-$version-win-x64.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "https://download.deepseek.com/dsh-desk/feeds/win-x64/develop.yml",
+            "regex": "(?m)^sha512:\\s*(?:>-\\s*)?$base64"
+        }
+    }
+}
