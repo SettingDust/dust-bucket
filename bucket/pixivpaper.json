@@ -1,0 +1,31 @@
+{
+    "version": "Preview2",
+    "description": "Unofficial Pixiv client and multi-monitor live wallpaper engine for Windows.",
+    "homepage": "https://github.com/ic3nya/PixivPaper",
+    "license": "Freeware",
+    "notes": "Pixiv login requires the Microsoft Edge WebView2 Runtime.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ic3nya/PixivPaper/releases/download/Preview2/PixivPaper_preview2_zip.zip",
+            "hash": "6cac14784a48976a8eb488036ad32e7238d45c43c25bfcd3da7f6bcfda11b8b4"
+        }
+    },
+    "extract_dir": "Publish",
+    "shortcuts": [
+        [
+            "PixivPaper.exe",
+            "PixivPaper"
+        ]
+    ],
+    "checkver": {
+        "url": "https://github.com/ic3nya/PixivPaper/releases/latest",
+        "regex": "/ic3nya/PixivPaper/releases/tag/(Preview(\\d+))"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ic3nya/PixivPaper/releases/download/$version/PixivPaper_preview$match2_zip.zip"
+            }
+        }
+    }
+}
