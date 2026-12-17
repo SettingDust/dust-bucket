@@ -1,17 +1,17 @@
 {
-    "version": "0.150.0",
+    "version": "0.151.0",
     "description": "An AI-powered next-generation translator for novels, games, and subtitles.",
     "homepage": "https://github.com/neavo/LinguaGacha",
     "license": "Freeware",
     "##": "No LICENSE file in upstream repo; classified as Freeware per author's usage terms in README.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.150.0/LinguaGacha_v0.150.0_Windows_x64.zip",
-            "hash": "bfb57f7824aa69616621ff796cb99d5f75ee56f37e8fe5ff511c9ceaae4ccdce"
+            "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.151.0/LinguaGacha_v0.151.0_Windows_x64.zip",
+            "hash": "ddb10ff7ed7be054749df791620041a748bfb584ca16b57fff635afe9ab2bdf7"
         },
         "arm64": {
-            "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.150.0/LinguaGacha_v0.150.0_Windows_arm64.zip",
-            "hash": "32cd772577f1edd43b839fc2894a99589d810d51db0bab823d9a33858b3df37a"
+            "url": "https://github.com/neavo/LinguaGacha/releases/download/MANUAL_BUILD_v0.151.0/LinguaGacha_v0.151.0_Windows_arm64.zip",
+            "hash": "7481bd65dfcda72a8df9fd8ec5fffc2ef624a50fc90c7c148dc1fd98f99b7cc9"
         }
     },
     "shortcuts": [
