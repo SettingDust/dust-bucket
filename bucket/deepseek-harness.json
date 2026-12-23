@@ -1,12 +1,12 @@
 {
-    "version": "0.3.0-rc.4",
+    "version": "0.4.0-alpha.1",
     "description": "DeepSeek Harness desktop application (development channel).",
     "homepage": "https://github.com/deepseek-ai/deepseek-harness",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/develop/deepseek-harness-0.3.0-rc.4-win-x64.exe#/dl.7z",
-            "hash": "sha512:0182e1ea321215cfbfcb90f075f71276cf1557fdaf77a9943809e1cf3565576a7d61fd57acf20fc274a2b979d2b0a14ee772b6fbda4543f0c9e903e840cab76e"
+            "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/develop/deepseek-harness-0.4.0-alpha.1-win-x64.exe#/dl.7z",
+            "hash": "sha512:2a7c0ceb1a3153842c45161aefa84d8b8c828618bf44cf334099be09e3449bf00c8f31f3fd680e5b86f05627df3b860123f073d3e801f772fafd3a7e0f34958a"
         }
     },
     "pre_install": [
